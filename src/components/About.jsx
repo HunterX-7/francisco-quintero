@@ -28,7 +28,7 @@ const About = () => {
         <h2 className={`${styles.sectionHeadText} text-[#07BEB8] tracking-wider`}>Summary</h2>
       </motion.div>
       <motion.p variants={fadeIn("", "", 0.1, 1)} className='text-white mt-4 text-[18px] max-w-3xl leading-[30px]'>
-      Skilled Software Engineer and Salesforce Consultant with 3+ years of experience in full-stack development and CRM solutions. Proficient in Salesforce configuration, Apex development, Flow automation, and integration with third-party systems. Expert at leveraging data analytics tools like Tableau, Power BI, and Einstein Analytics to transform complex datasets into actionable business insights. Certified in Salesforce and Tableau, with a proven track record of optimizing business processes, implementing scalable solutions, and driving user adoption.
+      Analytics and Insight Analyst and former Salesforce Consultant with 4+ years of experience in data analytics, CRM solutions, and full-stack development. Skilled in building Power BI dashboards, revenue forecasts, and automated Alteryx and SQL pipelines that turn complex data into actionable insights for leadership. Experienced leading Salesforce Administrators as a Business Analyst, aligning org priorities with business goals. Certified in Salesforce, Power BI, Tableau, and Azure.
       </motion.p>
       <div className='mt-20 flex flex-wrap gap-10 justify-center items-center'>
         {services.map((service, index) => (

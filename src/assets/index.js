@@ -29,6 +29,7 @@ import dev from "./company/dev.png";
 import mqt from "./company/MQT.png";
 import adr from "./company/adr.png";
 import align from "./company/align.png";
+import ace from "./company/ace.png";
 
 import fashion from "./Fashion-Week.jpeg";
 import tribalcargo from "./TribalCargo.png";
@@ -90,6 +91,7 @@ export {
   callcenter,
   align,
   adr,
+  ace,
   align1,
   fspanama,
   salesforce,
