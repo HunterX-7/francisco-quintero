@@ -9,7 +9,7 @@ const Hero = () => {
       <div className={`${styles.paddingX} absolute inset-0 top-[120px] max-w-7xl mx-auto flex flex-row items-start gap-5`}>
         <div className='flex flex-col items-center justify-center'>
           <h1 className={`${styles.heroHeadText}`}>Hi, I&apos;m <span className='text-[#07BEB8]'>Francisco</span></h1>
-          <p className={`${styles.heroSubText} text-center w-[75%]`}>A passionate Salesforce Consultant with expertise in cloud architecture and a keen interest in data analytics, dedicated to building scalable enterprise solutions. 
+          <p className={`${styles.heroSubText} text-center w-[75%]`}>An Analytics and Insight Analyst with a Salesforce background, turning business data into dashboards and insights that drive better decisions. 
             <span className="hidden lg:block">Let&apos;s work together and bring your ideas to life!</span>
           </p>
         </div>
